@@ -1,0 +1,12 @@
+/.nvim_build_cache
+
+# Puzzle inputs (including files in day directories)
+input*.txt
+
+# C build artifacts
+main
+solution
+a.out
+*.o
+*.out
+build/
