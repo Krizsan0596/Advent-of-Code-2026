@@ -3,6 +3,16 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+
+int compare(const void* a, const void* b) {
+    const char template[] = "rvbgyo";
+
+    const char* pa = strchr(template, *(char*)a);
+    const char* pb = strchr(template, *(char*)b);
+
+    return (pa > pb) - (pa < pb);
+}
+
 int main(void) {
     const char colors[] = "roygbv";
 
@@ -13,6 +23,8 @@ int main(void) {
     rewind(file);
     char* input = malloc(sizeof(char) * len);
     fscanf(file, "%s", input);
+
+    qsort(input, len, sizeof(char), compare);
 
     int sum = 0;
     char current = 'r';
