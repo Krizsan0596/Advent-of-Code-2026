@@ -57,5 +57,8 @@ int main(void) {
 
     printf("\n%d", freqs[index - 1].number * freqs[index - 2].number * freqs[index - 3].number);
 
+    free(freqs);
+    free(nums);
+
     return 0;
 }

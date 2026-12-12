@@ -52,5 +52,7 @@ int main(void) {
 
     printf("%d\n", sum);
 
+    free(input);
+
     return 0;
 }

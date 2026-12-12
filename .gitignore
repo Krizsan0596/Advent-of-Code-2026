@@ -1,4 +1,4 @@
-/.nvim_build_cache
+.nvim_build_cache
 
 # Puzzle inputs (including files in day directories)
 input*.txt
